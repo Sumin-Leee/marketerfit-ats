@@ -3,6 +3,12 @@
 정량 퍼널 지표(PostgreSQL)와 정성 캠페인 맥락(MongoDB)을 결합한 마케터 특화 인재 매칭 웹 앱.
 자동으로 채용 여부를 판단하지 않고, **후보 목록과 충족 근거**를 제시합니다. 모든 데이터는 가상입니다.
 
+- **앱 (Streamlit)**: https://marketerfit-ats.streamlit.app/
+- **API 문서 (FastAPI Swagger)**: https://marketerfit-ats-production.up.railway.app/docs
+- **로그인**: 없음 (별도 id/password 없이 바로 사용)
+- **DB**: 수업 서버 — PostgreSQL `t_2245029_*`, MongoDB `s2245029db`
+- **발표자료**: `docs/MarketerFit_ATS_발표자료.pptx`
+
 ```
 Browser ──> Streamlit GUI (8501) ──HTTP──> FastAPI (8000) ──> PostgreSQL  (t_<학번>_*)
                                                           └─> MongoDB     (s<학번>db)
